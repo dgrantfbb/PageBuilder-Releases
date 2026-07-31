@@ -1,4 +1,4 @@
-﻿# Page Builder — Releases
+# Page Builder — Releases
 
 Public download page for **Page Builder**, a desktop page builder (Electron + React).
 
@@ -10,7 +10,7 @@ See [Releases](https://github.com/dgrantfbb/PageBuilder-Releases/releases/latest
 
 ## System requirements
 
-- Windows 10/11 (64-bit) for .exe builds
+- Windows 10/11 (64-bit) for `.exe` builds
 - macOS / Linux builds when published (see release assets)
 
 ## License
@@ -19,4 +19,6 @@ MIT — see [LICENSE](LICENSE).
 
 ## Updates
 
-Download and run the latest installer from Releases. In-app auto-update may be added in a future release.
+Packaged installs check for updates automatically (and via Help → **Check for updates**) against this repository’s GitHub Releases feed (`latest.yml`).
+
+You can always download and run the latest installer from [Releases](https://github.com/dgrantfbb/PageBuilder-Releases/releases/latest) as a fallback.
